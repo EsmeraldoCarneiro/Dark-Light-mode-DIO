@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600&display=swap');
+
+/* 1. Variáveis de Cor: Facilitam a manutenção e garantem harmonia */
+:root {
+    --bg-color: #f4f7f6;
+    --text-color: #333c4d;
+    --accent-color: #4e545c;
+    --btn-text: #ffffff;
+    --footer-bg: #333c4d;
+    --transition-speed: 0.4s;
+}
+
+/* 2. Cores do Modo Escuro: Tons mais suaves que o preto puro (#000) */
+body.dark-mode {
+    --bg-color: #1a1c20;
+    --text-color: #e5e8e8;
+    --accent-color: #faee49; /* Amarelo para destaque no Dark Mode */
+    --btn-text: #1a1c20;
+    --footer-bg: #000000;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    font-family: 'Quicksand', sans-serif;
+    /* A mágica do visual atraente: Transição suave em tudo */
+    transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+main {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Espaço entre o título e o botão */
+}
+
+h1 {
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* 3. Estilização do Botão: Bordas arredondadas e sombras */
+button {
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    height: 65px;
+    width: 220px;
+    border: 2px solid var(--accent-color);
+    background-color: var(--accent-color);
+    color: var(--btn-text);
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Sombra para dar profundidade */
+    transition: transform 0.2s, background-color var(--transition-speed);
+}
+
+button:hover {
+    transform: scale(1.05); /* Efeito de "pulsação" ao passar o mouse */
+    filter: brightness(1.2);
+}
+
+button:active {
+    transform: scale(0.95); /* Efeito de clique */
+}
+
+footer {
+    width: 100%;
+    background-color: var(--footer-bg);
+    padding: 20px;
+    color: #ffffff;
+    position: fixed;
+    bottom: 0;
+    text-align: center;
+    font-size: 0.9rem;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
